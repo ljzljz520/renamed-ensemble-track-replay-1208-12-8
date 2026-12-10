@@ -1,0 +1,147 @@
+{
+  "format": "etw-bench-v1",
+  "startedAt": "2026-12-10T22:14:36.697Z",
+  "node": "v22.23.4",
+  "platform": "linux/arm64",
+  "cpuCount": 10,
+  "historyLookup": {
+    "records": 300000,
+    "queries": 2000,
+    "buildDecodeMs": 209.54,
+    "minMs": 0,
+    "avgMs": 0,
+    "p95Ms": 0,
+    "p99Ms": 0,
+    "maxMs": 0.037,
+    "limitMs": 100,
+    "passed": true,
+    "correctness": [
+      {
+        "name": "第一小提琴",
+        "ok": true,
+        "actualTrackNo": 1,
+        "actualStartBeat": 9999,
+        "expected": {
+          "trackNo": 1,
+          "renameBeat": 10000,
+          "segmentStart": 9999
+        }
+      },
+      {
+        "name": "第二小提琴",
+        "ok": true,
+        "actualTrackNo": 2,
+        "actualStartBeat": 9999,
+        "expected": {
+          "trackNo": 2,
+          "renameBeat": 10000,
+          "segmentStart": 9999
+        }
+      },
+      {
+        "name": "中提琴",
+        "ok": true,
+        "actualTrackNo": 3,
+        "actualStartBeat": 19999,
+        "expected": {
+          "trackNo": 3,
+          "renameBeat": 20000,
+          "segmentStart": 19999
+        }
+      },
+      {
+        "name": "大提琴",
+        "ok": true,
+        "actualTrackNo": 4,
+        "actualStartBeat": 19999,
+        "expected": {
+          "trackNo": 4,
+          "renameBeat": 20000,
+          "segmentStart": 19999
+        }
+      },
+      {
+        "name": "长笛",
+        "ok": true,
+        "actualTrackNo": 5,
+        "actualStartBeat": 4999,
+        "expected": {
+          "trackNo": 5,
+          "renameBeat": 5000,
+          "segmentStart": 4999
+        }
+      },
+      {
+        "name": "双簧管",
+        "ok": true,
+        "actualTrackNo": 6,
+        "actualStartBeat": 4999,
+        "expected": {
+          "trackNo": 6,
+          "renameBeat": 5000,
+          "segmentStart": 4999
+        }
+      },
+      {
+        "name": "小号",
+        "ok": true,
+        "actualTrackNo": 7,
+        "actualStartBeat": 14999,
+        "expected": {
+          "trackNo": 7,
+          "renameBeat": 15000,
+          "segmentStart": 14999
+        }
+      },
+      {
+        "name": "圆号",
+        "ok": true,
+        "actualTrackNo": 8,
+        "actualStartBeat": 14999,
+        "expected": {
+          "trackNo": 8,
+          "renameBeat": 15000,
+          "segmentStart": 14999
+        }
+      }
+    ]
+  },
+  "throughput": {
+    "streams": [
+      {
+        "id": "A",
+        "wireMiB": 33.09,
+        "logicalMiB": 32.9,
+        "packets": 8422,
+        "segments": 64000,
+        "workerMs": 369,
+        "workerMiBPerS": 89.8
+      },
+      {
+        "id": "B",
+        "wireMiB": 33.09,
+        "logicalMiB": 32.9,
+        "packets": 8422,
+        "segments": 64000,
+        "workerMs": 402,
+        "workerMiBPerS": 82.2
+      }
+    ],
+    "singleThread": {
+      "wireMiB": 33.09,
+      "ms": 271,
+      "miBPerS": 121.9,
+      "records": 64010,
+      "tracks": 8
+    },
+    "dualWorker": {
+      "wallMs": 462,
+      "totalWireMiB": 66.18,
+      "aggregateMiBPerS": 143.3,
+      "workerCount": 2,
+      "limitMiBPerS": 5,
+      "passed": true
+    }
+  },
+  "ok": true
+}

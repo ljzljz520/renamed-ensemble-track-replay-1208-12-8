@@ -1,0 +1,5990 @@
+{
+  "format": "etw-acceptance-v1",
+  "startedAt": "2026-12-10T22:15:30.855Z",
+  "durationMs": 1497,
+  "node": "v22.23.4",
+  "platform": "linux/arm64",
+  "scoreCount": 16,
+  "totals": {
+    "breakpoints": 6841,
+    "breakpointPassed": 6841,
+    "breakpointFailures": 0,
+    "byteAtATimeScores": 16,
+    "byteAtATimeFailures": 0,
+    "packetScores": 16,
+    "packetFailures": 0,
+    "scenarioScores": 16,
+    "scenarioFailures": 0,
+    "exportChecks": 142,
+    "exportFailures": 0
+  },
+  "scores": [
+    {
+      "id": "S01",
+      "index": 0,
+      "file": "score-01.ens",
+      "bytes": 12800,
+      "tracks": 8,
+      "emptyTrackNos": [
+        7,
+        8
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 226,
+        "passed": 226,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 8,
+        "records": 239
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "00b00fbf8e349871d556e804e27b8b49d5bab12b650b6ec37f314d918cfc92d6"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "7bacee583d404bc3d39e96cc0d8177bb3412abaf83e2723a384a6213be08f594"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "424c7ba17f84a3b78ce422c05e8799a815a2bc48658f054f81574fdd67f75310"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "e6798b03fa61cc2835c751d55ddd810cf13446e723f55be0c0448b98c62502ff"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "b45ad0d95fe221259ced270dd55968ed01bbcf5ee7cc0eeb7db74f47bd460a2e"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "35a76a8179190ce5bb43dc39b757a3d164397c32a8c600dfda46fa0c73fe3ab9"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 76,
+              "scheduleIds": [
+                4,
+                3,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 44,
+              "endBeat": 48,
+              "beat": 48
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "861efc52217193c9da391d4b0c48e95cd1249d400fbda6a8cee061259b3a6b57",
+              "expectedSha": "861efc52217193c9da391d4b0c48e95cd1249d400fbda6a8cee061259b3a6b57"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 12
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 8,
+              "expected": 8,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 29,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 3,
+                  "beat": 30,
+                  "trackNo": 6,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S01",
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S01",
+                  "side": 1
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 29,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 3,
+                  "beat": 30,
+                  "trackNo": 6,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S01",
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S01",
+                  "side": 1
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1105,
+                "sha256": "00b00fbf8e349871d556e804e27b8b49d5bab12b650b6ec37f314d918cfc92d6"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1115,
+                "sha256": "7bacee583d404bc3d39e96cc0d8177bb3412abaf83e2723a384a6213be08f594"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 989,
+                "sha256": "424c7ba17f84a3b78ce422c05e8799a815a2bc48658f054f81574fdd67f75310"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 964,
+                "sha256": "e6798b03fa61cc2835c751d55ddd810cf13446e723f55be0c0448b98c62502ff"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1008,
+                "sha256": "b45ad0d95fe221259ced270dd55968ed01bbcf5ee7cc0eeb7db74f47bd460a2e"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1070,
+                "sha256": "35a76a8179190ce5bb43dc39b757a3d164397c32a8c600dfda46fa0c73fe3ab9"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 12,
+              "pauseSegmentId": 12
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S02",
+      "index": 1,
+      "file": "score-02.ens",
+      "bytes": 20332,
+      "tracks": 8,
+      "emptyTrackNos": [
+        8
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 333,
+        "passed": 333,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 8,
+        "records": 376
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "66576817e046c51c6090a5755b577dad8a7473ddde5742f71c2ec28819476216"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "f3e8095e78c8a2482352f49654b86d2da75636c07874b6d27199404a5dd197b1"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "efb85ced3365cc4aa03ef33c773ce3b61249b6b352b0d437ce24025b9e69edd6"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "2ade278266afd854bcc80fc0445c6bce98eeb9b801aa370cf94cb0072ef58e37"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "af8958a968e7f1ede050f80271af08aad694b0ac565cde00fc6d41f1bd3499c3"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "be1024361d643054fb0a41420e7028b8f04d7c52dd1bd5535ea24ca825338416"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "cbe3321dbbe4499621f2b52a7c9cdefc0a5b5be10c0e9177c1f3ea1413f8782e"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 108,
+              "scheduleIds": [
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 68,
+              "endBeat": 72,
+              "beat": 72
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "6e687f8628d23007960008b54d3d1375904ba2a2290c3f36bf44cadf2bbdb34a",
+              "expectedSha": "6e687f8628d23007960008b54d3d1375904ba2a2290c3f36bf44cadf2bbdb34a"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 18
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 8,
+              "expected": 8,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S02",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S02",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 122,
+                  "trackNo": 5,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 156,
+                  "trackNo": 7,
+                  "name": "小军鼓",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S02",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S02",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 122,
+                  "trackNo": 5,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 156,
+                  "trackNo": 7,
+                  "name": "小军鼓",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1510,
+                "sha256": "66576817e046c51c6090a5755b577dad8a7473ddde5742f71c2ec28819476216"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1512,
+                "sha256": "f3e8095e78c8a2482352f49654b86d2da75636c07874b6d27199404a5dd197b1"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1323,
+                "sha256": "efb85ced3365cc4aa03ef33c773ce3b61249b6b352b0d437ce24025b9e69edd6"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 1383,
+                "sha256": "2ade278266afd854bcc80fc0445c6bce98eeb9b801aa370cf94cb0072ef58e37"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1401,
+                "sha256": "af8958a968e7f1ede050f80271af08aad694b0ac565cde00fc6d41f1bd3499c3"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1444,
+                "sha256": "be1024361d643054fb0a41420e7028b8f04d7c52dd1bd5535ea24ca825338416"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 1511,
+                "sha256": "cbe3321dbbe4499621f2b52a7c9cdefc0a5b5be10c0e9177c1f3ea1413f8782e"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 18,
+              "pauseSegmentId": 18
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S03",
+      "index": 2,
+      "file": "score-03.ens",
+      "bytes": 30019,
+      "tracks": 9,
+      "emptyTrackNos": [
+        9
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 469,
+        "passed": 469,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 9,
+        "records": 554
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "7b813d0c084cc007d730fe5f5e441680ff1c0b5fc3914817c2dfb22edf20a336"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "70d5da171789395fb8675c96f8c54debed52a0472fd6d5750ece1e05415108d8"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "7d2667f39052457315f274f3cfc38e85b9160812412f06b85399ed47f6b12044"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "bf15ef68ca2fbf8ef1633005e219cd8ada5eb776a58c35c0e33342d624c26160"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "0eb657bdac07551e285775b13425b43282a509ac8693606b81ad509d56c6e188"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "4eed591394c0f03e12eb81ab6b03248cc03d725a2437ea106d46b20d9c4645db"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "da37a8a15d2d5ba1f1c5e84b7832296a731549d41d301745b92308037d03bb3b"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "608d7cd03b95c6ac431882d0a2069cf133ac9bd49f36681d73ed4ea237acecf7"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 158,
+              "scheduleIds": [
+                5,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 92,
+              "endBeat": 96,
+              "beat": 96
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "fb6d8d2e2c4cc0b033ddf135950a854dba2ca38fccdbb93ae6400bc0fb591e52",
+              "expectedSha": "fb6d8d2e2c4cc0b033ddf135950a854dba2ca38fccdbb93ae6400bc0fb591e52"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 24
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 9,
+              "expected": 9,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 51,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S03",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S03",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 152,
+                  "trackNo": 6,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 186,
+                  "trackNo": 8,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 51,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S03",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S03",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 152,
+                  "trackNo": 6,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 186,
+                  "trackNo": 8,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1964,
+                "sha256": "7b813d0c084cc007d730fe5f5e441680ff1c0b5fc3914817c2dfb22edf20a336"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1996,
+                "sha256": "70d5da171789395fb8675c96f8c54debed52a0472fd6d5750ece1e05415108d8"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1826,
+                "sha256": "7d2667f39052457315f274f3cfc38e85b9160812412f06b85399ed47f6b12044"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 1800,
+                "sha256": "bf15ef68ca2fbf8ef1633005e219cd8ada5eb776a58c35c0e33342d624c26160"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1805,
+                "sha256": "0eb657bdac07551e285775b13425b43282a509ac8693606b81ad509d56c6e188"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1806,
+                "sha256": "4eed591394c0f03e12eb81ab6b03248cc03d725a2437ea106d46b20d9c4645db"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 1824,
+                "sha256": "da37a8a15d2d5ba1f1c5e84b7832296a731549d41d301745b92308037d03bb3b"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 1930,
+                "sha256": "608d7cd03b95c6ac431882d0a2069cf133ac9bd49f36681d73ed4ea237acecf7"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 24,
+              "pauseSegmentId": 24
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S04",
+      "index": 3,
+      "file": "score-04.ens",
+      "bytes": 39538,
+      "tracks": 11,
+      "emptyTrackNos": [
+        10,
+        11
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 615,
+        "passed": 615,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 11,
+        "records": 729
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "3189e12699fcce2e250558012d3ec11047cd6754d00db2c48fc68f195647ddd0"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "871f80ee7087744bc4aaa84121d40be158a66e9df52bb87165c655fa388bd835"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "02acd2e5abe3def516cd2d22592af8ff27e0f41539800453e2904dfa879a4478"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "8092d677a04051c71d5811284f093ae2cc5bf95d6aa791c9d040dd8b81b328ad"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "dbbe24b797a6b00feb04845d1d58275513b279bb3d043821471e78076dffe9df"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "de54cca1b61b9adaff363c2c9fbc4648153986b4cc87c4674306007aeccf3ece"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "03f5ec812ab87d300b4280eb8520a816fcc97214c38ffd2d0940af7c257cfa3a"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "d2556ae490b8695cfbe5f85467cd5e37f597649017c0f757617c8206e9dd43a5"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "17d1a90d9982c51b29aad8b2d98080c2b104be84d81c846fdd8da6f71ab961b6"
+        },
+        {
+          "trackNo": 10,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "trackNo": 11,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 212,
+              "scheduleIds": [
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 116,
+              "endBeat": 120,
+              "beat": 120
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "bb94d5e3cb0264edc6d4af86a926fadcf87c0513b8cff20948f269795023b7c3",
+              "expectedSha": "bb94d5e3cb0264edc6d4af86a926fadcf87c0513b8cff20948f269795023b7c3"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 30
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 11,
+              "expected": 11,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S04",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S04",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 148,
+                  "trackNo": 5,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 182,
+                  "trackNo": 7,
+                  "name": "大号小号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 5,
+                  "beat": 216,
+                  "trackNo": 9,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S04",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S04",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 148,
+                  "trackNo": 5,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 182,
+                  "trackNo": 7,
+                  "name": "大号小号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 5,
+                  "beat": 216,
+                  "trackNo": 9,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2397,
+                "sha256": "3189e12699fcce2e250558012d3ec11047cd6754d00db2c48fc68f195647ddd0"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2458,
+                "sha256": "871f80ee7087744bc4aaa84121d40be158a66e9df52bb87165c655fa388bd835"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 2182,
+                "sha256": "02acd2e5abe3def516cd2d22592af8ff27e0f41539800453e2904dfa879a4478"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 2194,
+                "sha256": "8092d677a04051c71d5811284f093ae2cc5bf95d6aa791c9d040dd8b81b328ad"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 2113,
+                "sha256": "dbbe24b797a6b00feb04845d1d58275513b279bb3d043821471e78076dffe9df"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1895,
+                "sha256": "de54cca1b61b9adaff363c2c9fbc4648153986b4cc87c4674306007aeccf3ece"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 2197,
+                "sha256": "03f5ec812ab87d300b4280eb8520a816fcc97214c38ffd2d0940af7c257cfa3a"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 2204,
+                "sha256": "d2556ae490b8695cfbe5f85467cd5e37f597649017c0f757617c8206e9dd43a5"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 2109,
+                "sha256": "17d1a90d9982c51b29aad8b2d98080c2b104be84d81c846fdd8da6f71ab961b6"
+              },
+              {
+                "trackNo": 10,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "trackNo": 11,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 30,
+              "pauseSegmentId": 30
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S05",
+      "index": 4,
+      "file": "score-05.ens",
+      "bytes": 32057,
+      "tracks": 7,
+      "emptyTrackNos": [
+        7
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 495,
+        "passed": 495,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 7,
+        "records": 591
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "82cd7bcd3769cbc7d916d1cfbcce002cc36d63d7fc5f27e673fe04e5a5218885"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "c54a4d08c109c80243b7a29e255add3d897f194862f894e005e63fc4bccf5619"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "eab4505b1af9f01928e2b4ca2ac74c6b4556b5485def269d1efc322c83053e4d"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "68b717e2a2279f988c0482fd298380feff44b79875282e0963673b2db65e8c28"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "cc6fed7375faf65cb6ba6145c12aa38891f5e5bcdc680fd06eb05b4d98ee88f2"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "86951ca054f8a43835c58da2554950825614d799835a3f53d0f8f69652ae81d5"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 71,
+              "scheduleIds": [
+                4,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 44,
+              "endBeat": 48,
+              "beat": 48
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "a88ac9016174544ced6184429e5e628e809a1b50b6a940b3abb9e6a051602190",
+              "expectedSha": "a88ac9016174544ced6184429e5e628e809a1b50b6a940b3abb9e6a051602190"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 12
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 7,
+              "expected": 7,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 25,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S05",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S05",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 178,
+                  "trackNo": 6,
+                  "name": "弱音圆号",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 25,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S05",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S05",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 178,
+                  "trackNo": 6,
+                  "name": "弱音圆号",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2832,
+                "sha256": "82cd7bcd3769cbc7d916d1cfbcce002cc36d63d7fc5f27e673fe04e5a5218885"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2971,
+                "sha256": "c54a4d08c109c80243b7a29e255add3d897f194862f894e005e63fc4bccf5619"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 2551,
+                "sha256": "eab4505b1af9f01928e2b4ca2ac74c6b4556b5485def269d1efc322c83053e4d"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 2537,
+                "sha256": "68b717e2a2279f988c0482fd298380feff44b79875282e0963673b2db65e8c28"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 2499,
+                "sha256": "cc6fed7375faf65cb6ba6145c12aa38891f5e5bcdc680fd06eb05b4d98ee88f2"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 2627,
+                "sha256": "86951ca054f8a43835c58da2554950825614d799835a3f53d0f8f69652ae81d5"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 12,
+              "pauseSegmentId": 12
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S06",
+      "index": 5,
+      "file": "score-06.ens",
+      "bytes": 14545,
+      "tracks": 8,
+      "emptyTrackNos": [
+        8
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 258,
+        "passed": 258,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 8,
+        "records": 271
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "77b65e9f8bed6240612cd06553f85899aa4d5cdf82e434afc474cc17a71c08ee"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "dbd80109af420ed05dda73e9e31bcad671bf60a7195209a1fc8185feb97e4931"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "5ce62b389356bb4ad2eb184932cca10c3bf3a439fe3993418d26f09bbc3be1ff"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "d76a6e42fc1fb8105252bbab155f96b23f06171d150bb4f8389ef7620a950c31"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "57f31a96dc98e69e9c22ac145d2f2cab8e53a3e0b1d20b4e89ef3e73017d89c5"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "df4b69112a909fe14cf2cfdf3638d3433a813cb744c2e4784c553c33a760d9fc"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "585edeeb93955ab2d8b464b9dc9dc4a71e6ed1f067f0c535aa0962ba1cdb8c9e"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 114,
+              "scheduleIds": [
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 68,
+              "endBeat": 72,
+              "beat": 72
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "8220c0984913dc1888e7eb14f432c1218de295a01ca601e6db90c01137058512",
+              "expectedSha": "8220c0984913dc1888e7eb14f432c1218de295a01ca601e6db90c01137058512"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 18
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 8,
+              "expected": 8,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S06",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S06",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 78,
+                  "trackNo": 5,
+                  "name": "低音长号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 112,
+                  "trackNo": 7,
+                  "name": "英国管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S06",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S06",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 78,
+                  "trackNo": 5,
+                  "name": "低音长号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 112,
+                  "trackNo": 7,
+                  "name": "英国管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1112,
+                "sha256": "77b65e9f8bed6240612cd06553f85899aa4d5cdf82e434afc474cc17a71c08ee"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1094,
+                "sha256": "dbd80109af420ed05dda73e9e31bcad671bf60a7195209a1fc8185feb97e4931"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1060,
+                "sha256": "5ce62b389356bb4ad2eb184932cca10c3bf3a439fe3993418d26f09bbc3be1ff"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 986,
+                "sha256": "d76a6e42fc1fb8105252bbab155f96b23f06171d150bb4f8389ef7620a950c31"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1019,
+                "sha256": "57f31a96dc98e69e9c22ac145d2f2cab8e53a3e0b1d20b4e89ef3e73017d89c5"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 962,
+                "sha256": "df4b69112a909fe14cf2cfdf3638d3433a813cb744c2e4784c553c33a760d9fc"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 908,
+                "sha256": "585edeeb93955ab2d8b464b9dc9dc4a71e6ed1f067f0c535aa0962ba1cdb8c9e"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 18,
+              "pauseSegmentId": 18
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S07",
+      "index": 6,
+      "file": "score-07.ens",
+      "bytes": 23455,
+      "tracks": 10,
+      "emptyTrackNos": [
+        9,
+        10
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 376,
+        "passed": 376,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 10,
+        "records": 437
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "c4fc50ea06577f6d11c0431470d9d9dc869370224fd09bd857f15ad23ad4df36"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "b4201db4dc988d550231af22dadde224f423eff4e2044b8b41cc727c01c891ee"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "c44c9e014a8cd44057bfca97610c3eb492339878338e6eb04a2a5ae42c751881"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "a4f1464da6194756246bcc2c0f10703a8d8afd4bf38800d4ceee9b158f0c7b42"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "702e3b3a6485855447734549a9a3a33df87582db99d555d501343113d1adf69e"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "a18ad2dd4309ebed0640bdc1a8d76e1d4ea29c1d0146ef78978ae18d593df455"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "fe0873e10149ce17474a3bb2f7bdaa6e7674de7357b7180c6facbc3d1caeaf84"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "685221f6aed2f54fc893280f7cbdf1278dc69edf65de5bdb2b8e222060cff394"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "trackNo": 10,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 163,
+              "scheduleIds": [
+                5,
+                3,
+                4,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 92,
+              "endBeat": 96,
+              "beat": 96
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "018a38175098c9b963189c2d139ca27f1d63bbaa019d048f94448bac5ff0ea83",
+              "expectedSha": "018a38175098c9b963189c2d139ca27f1d63bbaa019d048f94448bac5ff0ea83"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 24
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 10,
+              "expected": 10,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 39,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 3,
+                  "beat": 44,
+                  "trackNo": 6,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 4,
+                  "beat": 78,
+                  "trackNo": 8,
+                  "name": "低音长号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S07",
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S07",
+                  "side": 1
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 39,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 3,
+                  "beat": 44,
+                  "trackNo": 6,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 4,
+                  "beat": 78,
+                  "trackNo": 8,
+                  "name": "低音长号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S07",
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S07",
+                  "side": 1
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1598,
+                "sha256": "c4fc50ea06577f6d11c0431470d9d9dc869370224fd09bd857f15ad23ad4df36"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1558,
+                "sha256": "b4201db4dc988d550231af22dadde224f423eff4e2044b8b41cc727c01c891ee"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1377,
+                "sha256": "c44c9e014a8cd44057bfca97610c3eb492339878338e6eb04a2a5ae42c751881"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 1419,
+                "sha256": "a4f1464da6194756246bcc2c0f10703a8d8afd4bf38800d4ceee9b158f0c7b42"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1329,
+                "sha256": "702e3b3a6485855447734549a9a3a33df87582db99d555d501343113d1adf69e"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1367,
+                "sha256": "a18ad2dd4309ebed0640bdc1a8d76e1d4ea29c1d0146ef78978ae18d593df455"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 1493,
+                "sha256": "fe0873e10149ce17474a3bb2f7bdaa6e7674de7357b7180c6facbc3d1caeaf84"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 1395,
+                "sha256": "685221f6aed2f54fc893280f7cbdf1278dc69edf65de5bdb2b8e222060cff394"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "trackNo": 10,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 24,
+              "pauseSegmentId": 24
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S08",
+      "index": 7,
+      "file": "score-08.ens",
+      "bytes": 33049,
+      "tracks": 10,
+      "emptyTrackNos": [
+        10
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 514,
+        "passed": 514,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 10,
+        "records": 614
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "396baba069f80d6e9358c2e2e791c931617105b1c2fd2864498224e4c5128027"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "f8064c8f3ed93687c7210b0e70cef1cc0274dcb7f3545196d441616b947844e9"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "f7abe105a5a9d0d840d5bf38692dc978c65cb773222c00653f8d1faff731dfe1"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "50987709cac6c2a22b438aa791ce7ba49849d9b2a6ce6dafd50c3c509b24155e"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "45b6686f5e13d4b0c725bb6a03f112bf17cb3f670a9f8d4791945750c9812a09"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "cf497026bad776ba44da67a3ad06c5ce7b880d0c010d3aae9fef06941a5a15dd"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "e63e753ccb6b488c974eb96071852c58cc2fd9b5fd02fa2ee6fa154808f0ce04"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "8f88a7d2fadcef35106e9922781696abb2e82c5eef638ae0631df59587860f29"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "fe85afe853ee48419358ece32f993fc9cd6cbd28406ebb03688d361e242c415c"
+        },
+        {
+          "trackNo": 10,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 217,
+              "scheduleIds": [
+                5,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 116,
+              "endBeat": 120,
+              "beat": 120
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "6668bce68ec6aaab5316ecae6bf9b378f20944c9fb7edc9d2c0591eae9079ffd",
+              "expectedSha": "6668bce68ec6aaab5316ecae6bf9b378f20944c9fb7edc9d2c0591eae9079ffd"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 30
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 10,
+              "expected": 10,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 44,
+                  "trackNo": 9,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S08",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S08",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 200,
+                  "trackNo": 5,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 234,
+                  "trackNo": 7,
+                  "name": "小军鼓",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 44,
+                  "trackNo": 9,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S08",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S08",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 200,
+                  "trackNo": 5,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 234,
+                  "trackNo": 7,
+                  "name": "小军鼓",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2073,
+                "sha256": "396baba069f80d6e9358c2e2e791c931617105b1c2fd2864498224e4c5128027"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1907,
+                "sha256": "f8064c8f3ed93687c7210b0e70cef1cc0274dcb7f3545196d441616b947844e9"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1771,
+                "sha256": "f7abe105a5a9d0d840d5bf38692dc978c65cb773222c00653f8d1faff731dfe1"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 1720,
+                "sha256": "50987709cac6c2a22b438aa791ce7ba49849d9b2a6ce6dafd50c3c509b24155e"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1611,
+                "sha256": "45b6686f5e13d4b0c725bb6a03f112bf17cb3f670a9f8d4791945750c9812a09"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1876,
+                "sha256": "cf497026bad776ba44da67a3ad06c5ce7b880d0c010d3aae9fef06941a5a15dd"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 1830,
+                "sha256": "e63e753ccb6b488c974eb96071852c58cc2fd9b5fd02fa2ee6fa154808f0ce04"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 1809,
+                "sha256": "8f88a7d2fadcef35106e9922781696abb2e82c5eef638ae0631df59587860f29"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 1754,
+                "sha256": "fe85afe853ee48419358ece32f993fc9cd6cbd28406ebb03688d361e242c415c"
+              },
+              {
+                "trackNo": 10,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 30,
+              "pauseSegmentId": 30
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S09",
+      "index": 8,
+      "file": "score-09.ens",
+      "bytes": 27149,
+      "tracks": 7,
+      "emptyTrackNos": [
+        7
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 425,
+        "passed": 425,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 7,
+        "records": 502
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "b36f4ef7d83467b9e6a6f2cad12541aec94d82ec2865bc390e30106d72897017"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "c1c9392832cce41a5f5a9ac7cc52b5496728d817d3495aa2ed19f68a9fc86521"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "6945541aee84d2df38a26f864dfe7af650fe71ade35ca179fc16c48885e634b8"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "e5fd8d3f9ccef7ea6f87baccde4fb6d447cd2b71f63b0b805b644b6345210788"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "58cbbb75492d7d6f61bc2162b0e1bbf2d49fc8eafb76d7566228335b1218c561"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "3f6ceae0ba01cf87b1830ac55efb25cfa275b36d5338975d04723cc925db861d"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 67,
+              "scheduleIds": [
+                4,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 44,
+              "endBeat": 48,
+              "beat": 48
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "f39c57f8b817c3d2f74c6402d4e9762ee984f296d51f9e3bdf0f6244a0dfde6d",
+              "expectedSha": "f39c57f8b817c3d2f74c6402d4e9762ee984f296d51f9e3bdf0f6244a0dfde6d"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 12
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 7,
+              "expected": 7,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 29,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S09",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S09",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 230,
+                  "trackNo": 6,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 29,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S09",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S09",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 230,
+                  "trackNo": 6,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2486,
+                "sha256": "b36f4ef7d83467b9e6a6f2cad12541aec94d82ec2865bc390e30106d72897017"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2345,
+                "sha256": "c1c9392832cce41a5f5a9ac7cc52b5496728d817d3495aa2ed19f68a9fc86521"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 2092,
+                "sha256": "6945541aee84d2df38a26f864dfe7af650fe71ade35ca179fc16c48885e634b8"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 2203,
+                "sha256": "e5fd8d3f9ccef7ea6f87baccde4fb6d447cd2b71f63b0b805b644b6345210788"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 2213,
+                "sha256": "58cbbb75492d7d6f61bc2162b0e1bbf2d49fc8eafb76d7566228335b1218c561"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 2179,
+                "sha256": "3f6ceae0ba01cf87b1830ac55efb25cfa275b36d5338975d04723cc925db861d"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 12,
+              "pauseSegmentId": 12
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S10",
+      "index": 9,
+      "file": "score-10.ens",
+      "bytes": 37419,
+      "tracks": 9,
+      "emptyTrackNos": [
+        8,
+        9
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 578,
+        "passed": 578,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 9,
+        "records": 692
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "f0244d1dfc89c2ac8d7a06b3d7b8c42fc07663e39a41d07f76656c3e10f9d8c3"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "ebab8ff6f958500fd4f1eb9ec9238c706f84d2e20640553d4aab44dc776c150a"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "3357cff7bbba8466f7c5abca03bb1d24452a774e145082f7c8e8134fce5f7b30"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "baf9875d63feb121a2c1f38c6c3630952762000a650a22280ca0b5afc8086e14"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "bcbde382edf97ff640ca7449c5280d80c724c16534db524af2d344b4483f5bb3"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "ff2a4d783b9f32bfb449c343acc40b843c4580c2011eb97ae9fa41e511fdad68"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "9d7415a4cd6283771c213b882b49c9d5a98b9107ca4e2410598ba1b66dca3bbb"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 111,
+              "scheduleIds": [
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 68,
+              "endBeat": 72,
+              "beat": 72
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "6dfdbe7294935f4d77aef9541232838939dcc5325b8548d2a0eab86bdd8487f0",
+              "expectedSha": "6dfdbe7294935f4d77aef9541232838939dcc5325b8548d2a0eab86bdd8487f0"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 18
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 9,
+              "expected": 9,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S10",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S10",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 226,
+                  "trackNo": 5,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 260,
+                  "trackNo": 7,
+                  "name": "大号小号",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S10",
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S10",
+                  "side": 1
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 226,
+                  "trackNo": 5,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 260,
+                  "trackNo": 7,
+                  "name": "大号小号",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2826,
+                "sha256": "f0244d1dfc89c2ac8d7a06b3d7b8c42fc07663e39a41d07f76656c3e10f9d8c3"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2953,
+                "sha256": "ebab8ff6f958500fd4f1eb9ec9238c706f84d2e20640553d4aab44dc776c150a"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 2588,
+                "sha256": "3357cff7bbba8466f7c5abca03bb1d24452a774e145082f7c8e8134fce5f7b30"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 2512,
+                "sha256": "baf9875d63feb121a2c1f38c6c3630952762000a650a22280ca0b5afc8086e14"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 2619,
+                "sha256": "bcbde382edf97ff640ca7449c5280d80c724c16534db524af2d344b4483f5bb3"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 2640,
+                "sha256": "ff2a4d783b9f32bfb449c343acc40b843c4580c2011eb97ae9fa41e511fdad68"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 2500,
+                "sha256": "9d7415a4cd6283771c213b882b49c9d5a98b9107ca4e2410598ba1b66dca3bbb"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 18,
+              "pauseSegmentId": 18
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S11",
+      "index": 10,
+      "file": "score-11.ens",
+      "bytes": 16459,
+      "tracks": 9,
+      "emptyTrackNos": [
+        9
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 283,
+        "passed": 283,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 9,
+        "records": 310
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "428f6442ff2aceb8f1add7a509a910c40b6bbe938b1962d4b0cd38a2e8c339cd"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "4b9ed5c8acf9212587b73e7253ae763af37bf501409c40c61e6aa2203115af42"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "2237b499b37788816fcf949c5ad87c03daacdf302077f2bc5daddde9b5e44f27"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "d76695192a9dcaed1057e6d0b21138ac86e937fe630155fc17897816ec9c89ea"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "40984f9936880b399c4129dda12a0cc3ba62a6c6b975cce20741c447d49c27f6"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "e1045940b79ea3d651798e0e4cebc69ac523affdbf7443968a640302246f6c02"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "f61d3aa2710335e9c9a0768cf1ce7f34ac8930ec695f9f58304d454178932af2"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "639b51e8a21a4ec340ad2a6a2439cec08c0b041ba4cb5b1ff6aaa4b514fdffb1"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 166,
+              "scheduleIds": [
+                5,
+                3,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 92,
+              "endBeat": 96,
+              "beat": 96
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "dbfe60b0558ddf50ee005318578448de6a237cd3d3078f012168e047d2b80f11",
+              "expectedSha": "dbfe60b0558ddf50ee005318578448de6a237cd3d3078f012168e047d2b80f11"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 24
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 9,
+              "expected": 9,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 27,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 3,
+                  "beat": 64,
+                  "trackNo": 6,
+                  "name": "弱音圆号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S11",
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S11",
+                  "side": 1
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 98,
+                  "trackNo": 8,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 27,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 3,
+                  "beat": 64,
+                  "trackNo": 6,
+                  "name": "弱音圆号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S11",
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S11",
+                  "side": 1
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 98,
+                  "trackNo": 8,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1049,
+                "sha256": "428f6442ff2aceb8f1add7a509a910c40b6bbe938b1962d4b0cd38a2e8c339cd"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1128,
+                "sha256": "4b9ed5c8acf9212587b73e7253ae763af37bf501409c40c61e6aa2203115af42"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1039,
+                "sha256": "2237b499b37788816fcf949c5ad87c03daacdf302077f2bc5daddde9b5e44f27"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 988,
+                "sha256": "d76695192a9dcaed1057e6d0b21138ac86e937fe630155fc17897816ec9c89ea"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1001,
+                "sha256": "40984f9936880b399c4129dda12a0cc3ba62a6c6b975cce20741c447d49c27f6"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1007,
+                "sha256": "e1045940b79ea3d651798e0e4cebc69ac523affdbf7443968a640302246f6c02"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 826,
+                "sha256": "f61d3aa2710335e9c9a0768cf1ce7f34ac8930ec695f9f58304d454178932af2"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 944,
+                "sha256": "639b51e8a21a4ec340ad2a6a2439cec08c0b041ba4cb5b1ff6aaa4b514fdffb1"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 24,
+              "pauseSegmentId": 24
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S12",
+      "index": 11,
+      "file": "score-12.ens",
+      "bytes": 26556,
+      "tracks": 10,
+      "emptyTrackNos": [
+        10
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 426,
+        "passed": 426,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 10,
+        "records": 490
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "2647c013fdae77dab7e849119a0e1c0cc7c4224b15347e2a724aaf6fb1082df7"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "ea32ee2024901a82b455f099fadf8179b5cb72f0036a6353cb939260d2e939d9"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "18e7e44916a0eac7ca4cfff467457ffefabbebc4bd22fd8d01add36667378a80"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "eb10c190a150e782557d3520345eb31787ac13295002a5d48bad74fe8070168b"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "1944c3ff8393f07e20f2c112d14768941f4a15caff3f1727d394e4e57d1526bc"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "51421103a41a8680af788446efa869adaf7b84a45397882539ebaf970d35e813"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "ce455a106f238aef50f4d731a05b5b670afcfa9812568f58bd9f7c9584444abb"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "eaaed86c86dfd47e17cef53e8666b1fee3eec557f012a708eaa73b0a4e97e327"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "f8c2d1f56867032b1044c082d31805f0afc62648a452cd6022ff8fbfdb6142b5"
+        },
+        {
+          "trackNo": 10,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 220,
+              "scheduleIds": [
+                3,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 116,
+              "endBeat": 120,
+              "beat": 120
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "ee61e0feea8068c26857ca8fd2f138ad76a81cdb1a1f4cd9dd17233a5c04dc20",
+              "expectedSha": "ee61e0feea8068c26857ca8fd2f138ad76a81cdb1a1f4cd9dd17233a5c04dc20"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 30
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 10,
+              "expected": 10,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 3,
+                  "beat": 92,
+                  "trackNo": 5,
+                  "name": "低音长号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S12",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S12",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 126,
+                  "trackNo": 7,
+                  "name": "英国管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 5,
+                  "beat": 160,
+                  "trackNo": 9,
+                  "name": "弱音圆号",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 3,
+                  "beat": 92,
+                  "trackNo": 5,
+                  "name": "低音长号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S12",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S12",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 4,
+                  "beat": 126,
+                  "trackNo": 7,
+                  "name": "英国管",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 5,
+                  "beat": 160,
+                  "trackNo": 9,
+                  "name": "弱音圆号",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1579,
+                "sha256": "2647c013fdae77dab7e849119a0e1c0cc7c4224b15347e2a724aaf6fb1082df7"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1526,
+                "sha256": "ea32ee2024901a82b455f099fadf8179b5cb72f0036a6353cb939260d2e939d9"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1477,
+                "sha256": "18e7e44916a0eac7ca4cfff467457ffefabbebc4bd22fd8d01add36667378a80"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 1386,
+                "sha256": "eb10c190a150e782557d3520345eb31787ac13295002a5d48bad74fe8070168b"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1434,
+                "sha256": "1944c3ff8393f07e20f2c112d14768941f4a15caff3f1727d394e4e57d1526bc"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1410,
+                "sha256": "51421103a41a8680af788446efa869adaf7b84a45397882539ebaf970d35e813"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 1422,
+                "sha256": "ce455a106f238aef50f4d731a05b5b670afcfa9812568f58bd9f7c9584444abb"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 1406,
+                "sha256": "eaaed86c86dfd47e17cef53e8666b1fee3eec557f012a708eaa73b0a4e97e327"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 1578,
+                "sha256": "f8c2d1f56867032b1044c082d31805f0afc62648a452cd6022ff8fbfdb6142b5"
+              },
+              {
+                "trackNo": 10,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 30,
+              "pauseSegmentId": 30
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S13",
+      "index": 12,
+      "file": "score-13.ens",
+      "bytes": 22228,
+      "tracks": 8,
+      "emptyTrackNos": [
+        7,
+        8
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 354,
+        "passed": 354,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 8,
+        "records": 414
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "1b3af9b996609603b5c898fd48dccda40f3af5616d33f0d04eed12cc2a6d8094"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "a91507a0cd6d9e4f1b3e5f54ec6ac0808169e19c1655adcdcf379f1124ca0285"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "dda36033d3ec031f7c79721bd3e33a24ab2b82fdeaddbc5bb7c0042d3f92cf1e"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "e9de5c112045f4e022486a467183766432653d989af8725214a2ead41b57ecd7"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "295ef1506f563e16a24ef71026e4fac232530861d18c5eb58711a3b949e9634c"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "3b33ce4568b54f8e4c08fa7d519e25f577556c20ace31da8a157e52258be9309"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 65,
+              "scheduleIds": [
+                4,
+                1
+              ],
+              "pendingRecordBytes": 7
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 44,
+              "endBeat": 48,
+              "beat": 48
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "72dda67a9716aa56d47a08087fb0b0c7172e145b7b6cf6f8933b440b1abb23b3",
+              "expectedSha": "72dda67a9716aa56d47a08087fb0b0c7172e145b7b6cf6f8933b440b1abb23b3"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 12
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 8,
+              "expected": 8,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 25,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S13",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S13",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 58,
+                  "trackNo": 6,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 25,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 48,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S13",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 48,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S13",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 58,
+                  "trackNo": 6,
+                  "name": "低音单簧管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1913,
+                "sha256": "1b3af9b996609603b5c898fd48dccda40f3af5616d33f0d04eed12cc2a6d8094"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2018,
+                "sha256": "a91507a0cd6d9e4f1b3e5f54ec6ac0808169e19c1655adcdcf379f1124ca0285"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 1768,
+                "sha256": "dda36033d3ec031f7c79721bd3e33a24ab2b82fdeaddbc5bb7c0042d3f92cf1e"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 1688,
+                "sha256": "e9de5c112045f4e022486a467183766432653d989af8725214a2ead41b57ecd7"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1821,
+                "sha256": "295ef1506f563e16a24ef71026e4fac232530861d18c5eb58711a3b949e9634c"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 1746,
+                "sha256": "3b33ce4568b54f8e4c08fa7d519e25f577556c20ace31da8a157e52258be9309"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 12,
+              "pauseSegmentId": 12
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S14",
+      "index": 13,
+      "file": "score-14.ens",
+      "bytes": 31063,
+      "tracks": 8,
+      "emptyTrackNos": [
+        8
+      ],
+      "renameCount": 4,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 504,
+        "passed": 504,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 8,
+        "records": 575
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "d72e2219a1aa606901dee23b146147c9ea74913307a3d23a55bab45d5f2515ad"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "98624384d639bd8673393a89bcab9da5d5532b7073dc2467765a17ea9afffeb1"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "377b0936f7a62fee2a14369289351c1e837847148db445a8fc3c6ffcde26c6ce"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "13ef9753c51377a1b6d5204ac22a2b3995c155c94504eeba45ec4229ba7809d9"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "c4d32ae49ccd1cda8379e384dfea8dcc83fc1208fe9291d9cd391e3163e369f4"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "09d86bf308e4c7026d1015ab069b8e34aeadfe979cacac3a703bbc038769f13b"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "f5ff6be17eb878a95333752de29a6a3e3479e7c6c67e692aa2f9fbcb16b0593a"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 111,
+              "scheduleIds": [
+                4,
+                1
+              ],
+              "pendingRecordBytes": 10
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 68,
+              "endBeat": 72,
+              "beat": 72
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "c4024cbc62fdbdd4d8fb477b72f11a13b6e27b77b485f0ec039a4ac544f6c5aa",
+              "expectedSha": "c4024cbc62fdbdd4d8fb477b72f11a13b6e27b77b485f0ec039a4ac544f6c5aa"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 18
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 8,
+              "expected": 8,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 24,
+                  "trackNo": 7,
+                  "name": "小军鼓",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S14",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S14",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 278,
+                  "trackNo": 5,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 24,
+                  "trackNo": 7,
+                  "name": "小军鼓",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 72,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S14",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 72,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S14",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 278,
+                  "trackNo": 5,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2387,
+                "sha256": "d72e2219a1aa606901dee23b146147c9ea74913307a3d23a55bab45d5f2515ad"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2416,
+                "sha256": "98624384d639bd8673393a89bcab9da5d5532b7073dc2467765a17ea9afffeb1"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 2199,
+                "sha256": "377b0936f7a62fee2a14369289351c1e837847148db445a8fc3c6ffcde26c6ce"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 2097,
+                "sha256": "13ef9753c51377a1b6d5204ac22a2b3995c155c94504eeba45ec4229ba7809d9"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 2262,
+                "sha256": "c4d32ae49ccd1cda8379e384dfea8dcc83fc1208fe9291d9cd391e3163e369f4"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 2020,
+                "sha256": "09d86bf308e4c7026d1015ab069b8e34aeadfe979cacac3a703bbc038769f13b"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 2061,
+                "sha256": "f5ff6be17eb878a95333752de29a6a3e3479e7c6c67e692aa2f9fbcb16b0593a"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 18,
+              "pauseSegmentId": 18
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S15",
+      "index": 14,
+      "file": "score-15.ens",
+      "bytes": 42541,
+      "tracks": 9,
+      "emptyTrackNos": [
+        9
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 664,
+        "passed": 664,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 9,
+        "records": 784
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "d46873f2cc19d86a90e4beaafd233fd72cb9e79e9f6f38b5b9cb7ece78f8b732"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "920328d24fd8e684428c750d8b24ec62816127ebb78291947a85f6ea115eda20"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "6723f44db79f87b164c491f141dbe72e2d2e6162088cdf6b7219eebe3fab7ca5"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "1690d00199680463f7be0eaa8034b93878863c5601a492f0a188952825d1e570"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "dc2a889bb7044b5a589da10e56a3f094baf828cb072ef13c999ee71e17c6e815"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "3868d6f67066be1db77c0e4a44ebb14318092788bdb5a717d7d76e2499035118"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "d9d1fd3d8647cac4378322cd01ca5afd4f2d364fb6e8b99cfc206eee5aa9f3f2"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "29d502bfe6b6f1eeda466ddf0df3900c506a821ae6df7f9bb159c6a2f5cf9737"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 170,
+              "scheduleIds": [
+                5,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 92,
+              "endBeat": 96,
+              "beat": 96
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "b788318805932cde0858f0542741e82b620f768bfe18f28989b333b0389f0939",
+              "expectedSha": "b788318805932cde0858f0542741e82b620f768bfe18f28989b333b0389f0939"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 24
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 9,
+              "expected": 9,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 71,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S15",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S15",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 308,
+                  "trackNo": 6,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 342,
+                  "trackNo": 8,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 5,
+                  "beat": 71,
+                  "trackNo": 3,
+                  "name": "中提琴独奏",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 1,
+                  "beat": 96,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S15",
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 2,
+                  "beat": 96,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S15",
+                  "side": 1
+                },
+                {
+                  "seq": 3,
+                  "renameId": 3,
+                  "beat": 308,
+                  "trackNo": 6,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 4,
+                  "beat": 342,
+                  "trackNo": 8,
+                  "name": "低音巴松管",
+                  "swapId": null,
+                  "side": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 2773,
+                "sha256": "d46873f2cc19d86a90e4beaafd233fd72cb9e79e9f6f38b5b9cb7ece78f8b732"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 2959,
+                "sha256": "920328d24fd8e684428c750d8b24ec62816127ebb78291947a85f6ea115eda20"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 2573,
+                "sha256": "6723f44db79f87b164c491f141dbe72e2d2e6162088cdf6b7219eebe3fab7ca5"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 2654,
+                "sha256": "1690d00199680463f7be0eaa8034b93878863c5601a492f0a188952825d1e570"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 2580,
+                "sha256": "dc2a889bb7044b5a589da10e56a3f094baf828cb072ef13c999ee71e17c6e815"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 2500,
+                "sha256": "3868d6f67066be1db77c0e4a44ebb14318092788bdb5a717d7d76e2499035118"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 2720,
+                "sha256": "d9d1fd3d8647cac4378322cd01ca5afd4f2d364fb6e8b99cfc206eee5aa9f3f2"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 2504,
+                "sha256": "29d502bfe6b6f1eeda466ddf0df3900c506a821ae6df7f9bb159c6a2f5cf9737"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 24,
+              "pauseSegmentId": 24
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    },
+    {
+      "id": "S16",
+      "index": 15,
+      "file": "score-16.ens",
+      "bytes": 18370,
+      "tracks": 11,
+      "emptyTrackNos": [
+        10,
+        11
+      ],
+      "renameCount": 5,
+      "swapCount": 1,
+      "breakpoints": {
+        "total": 321,
+        "passed": 321,
+        "failures": []
+      },
+      "multiCut": {
+        "ok": true
+      },
+      "byteAtATime": {
+        "ok": true
+      },
+      "packetReplay": {
+        "ok": true,
+        "scheduleOk": true,
+        "modelOk": true,
+        "duplicates": 2,
+        "duplicateExpected": 2,
+        "trackCount": 11,
+        "records": 347
+      },
+      "exportChecks": [
+        {
+          "trackNo": 1,
+          "ok": true,
+          "sha256": "5e6b2f8a8f9fca77ffd1791c4c042d14819a14dd77ec2e9c526bb212e2a8e908"
+        },
+        {
+          "trackNo": 2,
+          "ok": true,
+          "sha256": "56978c81d81ea1f2f1b0fc630e15eef598e94fce61886330137b5a2d8fbc8881"
+        },
+        {
+          "trackNo": 3,
+          "ok": true,
+          "sha256": "b9c562b0af1e21122014acc3b097721bd5d2a6eb2fd64b01d0ad206711371238"
+        },
+        {
+          "trackNo": 4,
+          "ok": true,
+          "sha256": "7067b2fa360d0075b03b8dbafca77d3db73cf58cd87543c3751661d9b3d96458"
+        },
+        {
+          "trackNo": 5,
+          "ok": true,
+          "sha256": "52fae9ecd2621355bf94e690da37d33af827ef3011183aa413d22c464aa2171b"
+        },
+        {
+          "trackNo": 6,
+          "ok": true,
+          "sha256": "8c53c38111bd6dd4beb52aecccfd026dbb4ccd0d856dd0a58e97d05e22bb0b6e"
+        },
+        {
+          "trackNo": 7,
+          "ok": true,
+          "sha256": "f33fdee63fad83345887d9080ae0b183cc819c5f43a2fbb426be93e388e497b5"
+        },
+        {
+          "trackNo": 8,
+          "ok": true,
+          "sha256": "547efb128d59dbe8af27e1bb66b59f75469aeba3eac37376adbde4d1b6a6af97"
+        },
+        {
+          "trackNo": 9,
+          "ok": true,
+          "sha256": "99d092f28c5b326d940cecc9300b5474d0fac596f045ccf3636cdf84fd9ef49f"
+        },
+        {
+          "trackNo": 10,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "trackNo": 11,
+          "ok": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "swapScenario": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "half-arrival pause reached after command A before command B",
+            "ok": true,
+            "detail": {
+              "packetIndex": 225,
+              "scheduleIds": [
+                4,
+                5,
+                3,
+                1
+              ],
+              "pendingRecordBytes": 18
+            }
+          },
+          {
+            "name": "old-name lookup at the half state pins the original seat A",
+            "ok": true,
+            "detail": {
+              "expected": 1,
+              "actual": 1
+            }
+          },
+          {
+            "name": "located segment is the confirmed pre-rename string segment",
+            "ok": true,
+            "detail": {
+              "startBeat": 116,
+              "endBeat": 120,
+              "beat": 120
+            }
+          },
+          {
+            "name": "seat A already carries the post-swap display name from command A",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "seat B still carries its original name while command B is half",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "confirmed tones fetched at the pause belong to seat A pre-swap bytes",
+            "ok": true,
+            "detail": {
+              "actualSha": "97e673c983d0095c6599f67493909a17f69713b68a707ed4e8c61c8428793477",
+              "expectedSha": "97e673c983d0095c6599f67493909a17f69713b68a707ed4e8c61c8428793477"
+            }
+          },
+          {
+            "name": "seat A has confirmed string segments available at the pause",
+            "ok": true,
+            "detail": {
+              "count": 30
+            }
+          },
+          {
+            "name": "every late backup shard is deduped",
+            "ok": true,
+            "detail": {
+              "fed": 2,
+              "rejected": 2,
+              "registryDuplicates": 2
+            }
+          },
+          {
+            "name": "late backup shards did not create an extra track",
+            "ok": true,
+            "detail": {
+              "tracks": 11,
+              "expected": 11,
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          },
+          {
+            "name": "independent track indices match the whole-read reference table",
+            "ok": true,
+            "detail": {
+              "order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          },
+          {
+            "name": "after continuation seat A shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第二小提琴",
+              "expected": "第二小提琴"
+            }
+          },
+          {
+            "name": "after continuation seat B shows the swapped name",
+            "ok": true,
+            "detail": {
+              "actual": "第一小提琴",
+              "expected": "第一小提琴"
+            }
+          },
+          {
+            "name": "rename schedule is identical to the whole-piece manifest list",
+            "ok": true,
+            "detail": {
+              "actual": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 50,
+                  "trackNo": 7,
+                  "name": "大号小号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 5,
+                  "beat": 84,
+                  "trackNo": 9,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 112,
+                  "trackNo": 5,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S16",
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S16",
+                  "side": 1
+                }
+              ],
+              "expected": [
+                {
+                  "seq": 0,
+                  "renameId": 4,
+                  "beat": 50,
+                  "trackNo": 7,
+                  "name": "大号小号",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 1,
+                  "renameId": 5,
+                  "beat": 84,
+                  "trackNo": 9,
+                  "name": "钢片琴",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 2,
+                  "renameId": 3,
+                  "beat": 112,
+                  "trackNo": 5,
+                  "name": "短笛",
+                  "swapId": null,
+                  "side": 0
+                },
+                {
+                  "seq": 3,
+                  "renameId": 1,
+                  "beat": 120,
+                  "trackNo": 1,
+                  "name": "第二小提琴",
+                  "swapId": "SW-S16",
+                  "side": 0
+                },
+                {
+                  "seq": 4,
+                  "renameId": 2,
+                  "beat": 120,
+                  "trackNo": 2,
+                  "name": "第一小提琴",
+                  "swapId": "SW-S16",
+                  "side": 1
+                }
+              ]
+            }
+          },
+          {
+            "name": "exported raw accompaniment maps to the correct seats",
+            "ok": true,
+            "detail": [
+              {
+                "trackNo": 1,
+                "ok": true,
+                "bytes": 1051,
+                "sha256": "5e6b2f8a8f9fca77ffd1791c4c042d14819a14dd77ec2e9c526bb212e2a8e908"
+              },
+              {
+                "trackNo": 2,
+                "ok": true,
+                "bytes": 1075,
+                "sha256": "56978c81d81ea1f2f1b0fc630e15eef598e94fce61886330137b5a2d8fbc8881"
+              },
+              {
+                "trackNo": 3,
+                "ok": true,
+                "bytes": 965,
+                "sha256": "b9c562b0af1e21122014acc3b097721bd5d2a6eb2fd64b01d0ad206711371238"
+              },
+              {
+                "trackNo": 4,
+                "ok": true,
+                "bytes": 931,
+                "sha256": "7067b2fa360d0075b03b8dbafca77d3db73cf58cd87543c3751661d9b3d96458"
+              },
+              {
+                "trackNo": 5,
+                "ok": true,
+                "bytes": 1009,
+                "sha256": "52fae9ecd2621355bf94e690da37d33af827ef3011183aa413d22c464aa2171b"
+              },
+              {
+                "trackNo": 6,
+                "ok": true,
+                "bytes": 945,
+                "sha256": "8c53c38111bd6dd4beb52aecccfd026dbb4ccd0d856dd0a58e97d05e22bb0b6e"
+              },
+              {
+                "trackNo": 7,
+                "ok": true,
+                "bytes": 1006,
+                "sha256": "f33fdee63fad83345887d9080ae0b183cc819c5f43a2fbb426be93e388e497b5"
+              },
+              {
+                "trackNo": 8,
+                "ok": true,
+                "bytes": 946,
+                "sha256": "547efb128d59dbe8af27e1bb66b59f75469aeba3eac37376adbde4d1b6a6af97"
+              },
+              {
+                "trackNo": 9,
+                "ok": true,
+                "bytes": 967,
+                "sha256": "99d092f28c5b326d940cecc9300b5474d0fac596f045ccf3636cdf84fd9ef49f"
+              },
+              {
+                "trackNo": 10,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "trackNo": 11,
+                "ok": true,
+                "bytes": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ]
+          },
+          {
+            "name": "post-swap old-name lookup still returns the original seat A segment",
+            "ok": true,
+            "detail": {
+              "trackNo": 1,
+              "segmentId": 30,
+              "pauseSegmentId": 30
+            }
+          },
+          {
+            "name": "the other old name resolves to seat B history",
+            "ok": true,
+            "detail": {
+              "actual": 2,
+              "expected": 2
+            }
+          }
+        ]
+      },
+      "scheduleMatchManifest": true
+    }
+  ],
+  "ok": true
+}
