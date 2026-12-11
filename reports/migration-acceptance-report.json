@@ -1,0 +1,3647 @@
+{
+  "format": "legacy-migration-acceptance-v1",
+  "startedAt": "2026-12-11T02:48:52.479Z",
+  "durationMs": 835,
+  "node": "v22.23.4",
+  "platform": "linux/arm64",
+  "bookCount": 90,
+  "totals": {
+    "handoffs": 2415,
+    "activeHandoffs": 2339,
+    "voidHandoffs": 76,
+    "fragmentationPasses": 22228,
+    "fragmentationFailures": 0,
+    "expectationFailures": 0,
+    "idempotencyFailures": 0,
+    "issuedFirstPass": 1968,
+    "issuedSecondPass": 0,
+    "duplicateSkips": 1968
+  },
+  "books": [
+    {
+      "bookId": "LB001",
+      "file": "legacy-001.lpb",
+      "handoffCount": 31,
+      "active": 31,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 266,
+        "multibyteCuts": 264,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB001",
+        "seasonYear": 2000,
+        "totalRows": 31,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 22,
+          "duplicateCount": 0,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB002",
+      "file": "legacy-002.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 9,
+      "fragmentation": {
+        "passes": 262,
+        "multibyteCuts": 260,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB002",
+        "seasonYear": 2001,
+        "totalRows": 27,
+        "newlyIssued": 26,
+        "duplicateSkips": 0,
+        "parked": 1,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 48,
+          "duplicateCount": 22,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB003",
+      "file": "legacy-003.lpb",
+      "handoffCount": 25,
+      "active": 25,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 234,
+        "multibyteCuts": 232,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB003",
+        "seasonYear": 2002,
+        "totalRows": 25,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 70,
+          "duplicateCount": 48,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB004",
+      "file": "legacy-004.lpb",
+      "handoffCount": 24,
+      "active": 24,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 261,
+        "multibyteCuts": 259,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB004",
+        "seasonYear": 2003,
+        "totalRows": 24,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 92,
+          "duplicateCount": 70,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB005",
+      "file": "legacy-005.lpb",
+      "handoffCount": 30,
+      "active": 30,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 247,
+        "multibyteCuts": 245,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB005",
+        "seasonYear": 2004,
+        "totalRows": 30,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 116,
+          "duplicateCount": 92,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB006",
+      "file": "legacy-006.lpb",
+      "handoffCount": 26,
+      "active": 26,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 245,
+        "multibyteCuts": 243,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB006",
+        "seasonYear": 2005,
+        "totalRows": 26,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 140,
+          "duplicateCount": 116,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB007",
+      "file": "legacy-007.lpb",
+      "handoffCount": 28,
+      "active": 28,
+      "void": 0,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 256,
+        "multibyteCuts": 254,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB007",
+        "seasonYear": 2006,
+        "totalRows": 28,
+        "newlyIssued": 23,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 163,
+          "duplicateCount": 140,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB008",
+      "file": "legacy-008.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 252,
+        "multibyteCuts": 250,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB008",
+        "seasonYear": 2007,
+        "totalRows": 27,
+        "newlyIssued": 27,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 190,
+          "duplicateCount": 163,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB009",
+      "file": "legacy-009.lpb",
+      "handoffCount": 23,
+      "active": 23,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 225,
+        "multibyteCuts": 223,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB009",
+        "seasonYear": 2008,
+        "totalRows": 23,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 209,
+          "duplicateCount": 190,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB010",
+      "file": "legacy-010.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 235,
+        "multibyteCuts": 233,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB010",
+        "seasonYear": 2009,
+        "totalRows": 27,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 234,
+          "duplicateCount": 209,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB011",
+      "file": "legacy-011.lpb",
+      "handoffCount": 24,
+      "active": 24,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 246,
+        "multibyteCuts": 244,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB011",
+        "seasonYear": 2010,
+        "totalRows": 24,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 256,
+          "duplicateCount": 234,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB012",
+      "file": "legacy-012.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 2,
+      "fragmentation": {
+        "passes": 237,
+        "multibyteCuts": 235,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB012",
+        "seasonYear": 2011,
+        "totalRows": 29,
+        "newlyIssued": 29,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 285,
+          "duplicateCount": 256,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB013",
+      "file": "legacy-013.lpb",
+      "handoffCount": 23,
+      "active": 23,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 219,
+        "multibyteCuts": 217,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB013",
+        "seasonYear": 2012,
+        "totalRows": 23,
+        "newlyIssued": 18,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 303,
+          "duplicateCount": 285,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB014",
+      "file": "legacy-014.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 256,
+        "multibyteCuts": 254,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB014",
+        "seasonYear": 2013,
+        "totalRows": 27,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 328,
+          "duplicateCount": 303,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB015",
+      "file": "legacy-015.lpb",
+      "handoffCount": 24,
+      "active": 24,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 245,
+        "multibyteCuts": 243,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB015",
+        "seasonYear": 2014,
+        "totalRows": 24,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 352,
+          "duplicateCount": 328,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB016",
+      "file": "legacy-016.lpb",
+      "handoffCount": 29,
+      "active": 27,
+      "void": 2,
+      "renameCount": 3,
+      "fragmentation": {
+        "passes": 237,
+        "multibyteCuts": 235,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB016",
+        "seasonYear": 2015,
+        "totalRows": 29,
+        "newlyIssued": 26,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 378,
+          "duplicateCount": 352,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB017",
+      "file": "legacy-017.lpb",
+      "handoffCount": 28,
+      "active": 26,
+      "void": 2,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 254,
+        "multibyteCuts": 252,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB017",
+        "seasonYear": 2016,
+        "totalRows": 28,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 399,
+          "duplicateCount": 378,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB018",
+      "file": "legacy-018.lpb",
+      "handoffCount": 24,
+      "active": 21,
+      "void": 3,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 217,
+        "multibyteCuts": 215,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB018",
+        "seasonYear": 2017,
+        "totalRows": 24,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 418,
+          "duplicateCount": 399,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB019",
+      "file": "legacy-019.lpb",
+      "handoffCount": 28,
+      "active": 26,
+      "void": 2,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 251,
+        "multibyteCuts": 249,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB019",
+        "seasonYear": 2018,
+        "totalRows": 28,
+        "newlyIssued": 16,
+        "duplicateSkips": 0,
+        "parked": 12,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 434,
+          "duplicateCount": 418,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB020",
+      "file": "legacy-020.lpb",
+      "handoffCount": 24,
+      "active": 22,
+      "void": 2,
+      "renameCount": 3,
+      "fragmentation": {
+        "passes": 219,
+        "multibyteCuts": 217,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB020",
+        "seasonYear": 2019,
+        "totalRows": 24,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 5
+          },
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 451,
+          "duplicateCount": 434,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB021",
+      "file": "legacy-021.lpb",
+      "handoffCount": 22,
+      "active": 21,
+      "void": 1,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 214,
+        "multibyteCuts": 212,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB021",
+        "seasonYear": 2000,
+        "totalRows": 22,
+        "newlyIssued": 16,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 467,
+          "duplicateCount": 451,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB022",
+      "file": "legacy-022.lpb",
+      "handoffCount": 32,
+      "active": 29,
+      "void": 3,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 267,
+        "multibyteCuts": 265,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB022",
+        "seasonYear": 2001,
+        "totalRows": 32,
+        "newlyIssued": 18,
+        "duplicateSkips": 0,
+        "parked": 14,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          },
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 6
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 485,
+          "duplicateCount": 467,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB023",
+      "file": "legacy-023.lpb",
+      "handoffCount": 21,
+      "active": 19,
+      "void": 2,
+      "renameCount": 9,
+      "fragmentation": {
+        "passes": 229,
+        "multibyteCuts": 227,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB023",
+        "seasonYear": 2002,
+        "totalRows": 21,
+        "newlyIssued": 15,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 500,
+          "duplicateCount": 485,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB024",
+      "file": "legacy-024.lpb",
+      "handoffCount": 28,
+      "active": 26,
+      "void": 2,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 256,
+        "multibyteCuts": 254,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB024",
+        "seasonYear": 2003,
+        "totalRows": 28,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 522,
+          "duplicateCount": 500,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB025",
+      "file": "legacy-025.lpb",
+      "handoffCount": 25,
+      "active": 24,
+      "void": 1,
+      "renameCount": 3,
+      "fragmentation": {
+        "passes": 212,
+        "multibyteCuts": 210,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB025",
+        "seasonYear": 2004,
+        "totalRows": 25,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 8,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 1
+          },
+          {
+            "reason": null,
+            "count": 1
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 539,
+          "duplicateCount": 522,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB026",
+      "file": "legacy-026.lpb",
+      "handoffCount": 28,
+      "active": 25,
+      "void": 3,
+      "renameCount": 10,
+      "fragmentation": {
+        "passes": 274,
+        "multibyteCuts": 272,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB026",
+        "seasonYear": 2005,
+        "totalRows": 28,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 560,
+          "duplicateCount": 539,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB027",
+      "file": "legacy-027.lpb",
+      "handoffCount": 23,
+      "active": 21,
+      "void": 2,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 213,
+        "multibyteCuts": 211,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB027",
+        "seasonYear": 2006,
+        "totalRows": 23,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 577,
+          "duplicateCount": 560,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB028",
+      "file": "legacy-028.lpb",
+      "handoffCount": 28,
+      "active": 26,
+      "void": 2,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 249,
+        "multibyteCuts": 247,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB028",
+        "seasonYear": 2007,
+        "totalRows": 28,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 2
+          },
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 598,
+          "duplicateCount": 577,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB029",
+      "file": "legacy-029.lpb",
+      "handoffCount": 29,
+      "active": 28,
+      "void": 1,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 263,
+        "multibyteCuts": 261,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB029",
+        "seasonYear": 2008,
+        "totalRows": 29,
+        "newlyIssued": 20,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 618,
+          "duplicateCount": 598,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB030",
+      "file": "legacy-030.lpb",
+      "handoffCount": 31,
+      "active": 31,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 270,
+        "multibyteCuts": 268,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB030",
+        "seasonYear": 2009,
+        "totalRows": 31,
+        "newlyIssued": 28,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 646,
+          "duplicateCount": 618,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB031",
+      "file": "legacy-031.lpb",
+      "handoffCount": 30,
+      "active": 30,
+      "void": 0,
+      "renameCount": 10,
+      "fragmentation": {
+        "passes": 284,
+        "multibyteCuts": 282,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB031",
+        "seasonYear": 2010,
+        "totalRows": 30,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 671,
+          "duplicateCount": 646,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB032",
+      "file": "legacy-032.lpb",
+      "handoffCount": 34,
+      "active": 34,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 292,
+        "multibyteCuts": 290,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB032",
+        "seasonYear": 2011,
+        "totalRows": 34,
+        "newlyIssued": 31,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 702,
+          "duplicateCount": 671,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB033",
+      "file": "legacy-033.lpb",
+      "handoffCount": 22,
+      "active": 22,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 232,
+        "multibyteCuts": 230,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB033",
+        "seasonYear": 2012,
+        "totalRows": 22,
+        "newlyIssued": 20,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 722,
+          "duplicateCount": 702,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB034",
+      "file": "legacy-034.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 259,
+        "multibyteCuts": 257,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB034",
+        "seasonYear": 2013,
+        "totalRows": 29,
+        "newlyIssued": 26,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 748,
+          "duplicateCount": 722,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB035",
+      "file": "legacy-035.lpb",
+      "handoffCount": 24,
+      "active": 24,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 251,
+        "multibyteCuts": 249,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB035",
+        "seasonYear": 2014,
+        "totalRows": 24,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 770,
+          "duplicateCount": 748,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB036",
+      "file": "legacy-036.lpb",
+      "handoffCount": 28,
+      "active": 28,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 256,
+        "multibyteCuts": 254,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB036",
+        "seasonYear": 2015,
+        "totalRows": 28,
+        "newlyIssued": 26,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 796,
+          "duplicateCount": 770,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB037",
+      "file": "legacy-037.lpb",
+      "handoffCount": 26,
+      "active": 26,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 243,
+        "multibyteCuts": 241,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB037",
+        "seasonYear": 2016,
+        "totalRows": 26,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 818,
+          "duplicateCount": 796,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB038",
+      "file": "legacy-038.lpb",
+      "handoffCount": 23,
+      "active": 23,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 230,
+        "multibyteCuts": 228,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB038",
+        "seasonYear": 2017,
+        "totalRows": 23,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 1,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 840,
+          "duplicateCount": 818,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB039",
+      "file": "legacy-039.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 253,
+        "multibyteCuts": 251,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB039",
+        "seasonYear": 2018,
+        "totalRows": 27,
+        "newlyIssued": 27,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 867,
+          "duplicateCount": 840,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB040",
+      "file": "legacy-040.lpb",
+      "handoffCount": 23,
+      "active": 23,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 229,
+        "multibyteCuts": 227,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB040",
+        "seasonYear": 2019,
+        "totalRows": 23,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 886,
+          "duplicateCount": 867,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB041",
+      "file": "legacy-041.lpb",
+      "handoffCount": 23,
+      "active": 23,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 231,
+        "multibyteCuts": 229,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB041",
+        "seasonYear": 2000,
+        "totalRows": 23,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 1,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 908,
+          "duplicateCount": 886,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB042",
+      "file": "legacy-042.lpb",
+      "handoffCount": 31,
+      "active": 31,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 261,
+        "multibyteCuts": 259,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB042",
+        "seasonYear": 2001,
+        "totalRows": 31,
+        "newlyIssued": 29,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 937,
+          "duplicateCount": 908,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB043",
+      "file": "legacy-043.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 238,
+        "multibyteCuts": 236,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB043",
+        "seasonYear": 2002,
+        "totalRows": 27,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 958,
+          "duplicateCount": 937,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB044",
+      "file": "legacy-044.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 252,
+        "multibyteCuts": 250,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB044",
+        "seasonYear": 2003,
+        "totalRows": 29,
+        "newlyIssued": 26,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 984,
+          "duplicateCount": 958,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB045",
+      "file": "legacy-045.lpb",
+      "handoffCount": 24,
+      "active": 23,
+      "void": 1,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 237,
+        "multibyteCuts": 235,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB045",
+        "seasonYear": 2004,
+        "totalRows": 24,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 1
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1006,
+          "duplicateCount": 984,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB046",
+      "file": "legacy-046.lpb",
+      "handoffCount": 31,
+      "active": 30,
+      "void": 1,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 283,
+        "multibyteCuts": 281,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB046",
+        "seasonYear": 2005,
+        "totalRows": 31,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 1
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1030,
+          "duplicateCount": 1006,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB047",
+      "file": "legacy-047.lpb",
+      "handoffCount": 32,
+      "active": 29,
+      "void": 3,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 290,
+        "multibyteCuts": 288,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB047",
+        "seasonYear": 2006,
+        "totalRows": 32,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1055,
+          "duplicateCount": 1030,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB048",
+      "file": "legacy-048.lpb",
+      "handoffCount": 26,
+      "active": 24,
+      "void": 2,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 253,
+        "multibyteCuts": 251,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB048",
+        "seasonYear": 2007,
+        "totalRows": 26,
+        "newlyIssued": 20,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1075,
+          "duplicateCount": 1055,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB049",
+      "file": "legacy-049.lpb",
+      "handoffCount": 31,
+      "active": 30,
+      "void": 1,
+      "renameCount": 9,
+      "fragmentation": {
+        "passes": 273,
+        "multibyteCuts": 271,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB049",
+        "seasonYear": 2008,
+        "totalRows": 31,
+        "newlyIssued": 16,
+        "duplicateSkips": 0,
+        "parked": 15,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 5
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1091,
+          "duplicateCount": 1075,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB050",
+      "file": "legacy-050.lpb",
+      "handoffCount": 23,
+      "active": 21,
+      "void": 2,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 223,
+        "multibyteCuts": 221,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB050",
+        "seasonYear": 2009,
+        "totalRows": 23,
+        "newlyIssued": 15,
+        "duplicateSkips": 0,
+        "parked": 8,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 6
+          },
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1106,
+          "duplicateCount": 1091,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB051",
+      "file": "legacy-051.lpb",
+      "handoffCount": 28,
+      "active": 27,
+      "void": 1,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 262,
+        "multibyteCuts": 260,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB051",
+        "seasonYear": 2010,
+        "totalRows": 28,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1130,
+          "duplicateCount": 1106,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB052",
+      "file": "legacy-052.lpb",
+      "handoffCount": 31,
+      "active": 29,
+      "void": 2,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 276,
+        "multibyteCuts": 274,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB052",
+        "seasonYear": 2011,
+        "totalRows": 31,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 10,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 6
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1151,
+          "duplicateCount": 1130,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB053",
+      "file": "legacy-053.lpb",
+      "handoffCount": 27,
+      "active": 24,
+      "void": 3,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 245,
+        "multibyteCuts": 243,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB053",
+        "seasonYear": 2012,
+        "totalRows": 27,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 8,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          },
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1170,
+          "duplicateCount": 1151,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB054",
+      "file": "legacy-054.lpb",
+      "handoffCount": 30,
+      "active": 28,
+      "void": 2,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 246,
+        "multibyteCuts": 244,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB054",
+        "seasonYear": 2013,
+        "totalRows": 30,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1191,
+          "duplicateCount": 1170,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB055",
+      "file": "legacy-055.lpb",
+      "handoffCount": 31,
+      "active": 29,
+      "void": 2,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 271,
+        "multibyteCuts": 269,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB055",
+        "seasonYear": 2014,
+        "totalRows": 31,
+        "newlyIssued": 22,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1213,
+          "duplicateCount": 1191,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB056",
+      "file": "legacy-056.lpb",
+      "handoffCount": 26,
+      "active": 25,
+      "void": 1,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 248,
+        "multibyteCuts": 246,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB056",
+        "seasonYear": 2015,
+        "totalRows": 26,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 5
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1230,
+          "duplicateCount": 1213,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB057",
+      "file": "legacy-057.lpb",
+      "handoffCount": 27,
+      "active": 26,
+      "void": 1,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 252,
+        "multibyteCuts": 250,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB057",
+        "seasonYear": 2016,
+        "totalRows": 27,
+        "newlyIssued": 18,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1248,
+          "duplicateCount": 1230,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB058",
+      "file": "legacy-058.lpb",
+      "handoffCount": 28,
+      "active": 27,
+      "void": 1,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 252,
+        "multibyteCuts": 250,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB058",
+        "seasonYear": 2017,
+        "totalRows": 28,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1269,
+          "duplicateCount": 1248,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB059",
+      "file": "legacy-059.lpb",
+      "handoffCount": 28,
+      "active": 28,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 239,
+        "multibyteCuts": 237,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB059",
+        "seasonYear": 2018,
+        "totalRows": 28,
+        "newlyIssued": 23,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1292,
+          "duplicateCount": 1269,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB060",
+      "file": "legacy-060.lpb",
+      "handoffCount": 25,
+      "active": 25,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 253,
+        "multibyteCuts": 251,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB060",
+        "seasonYear": 2019,
+        "totalRows": 25,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1313,
+          "duplicateCount": 1292,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB061",
+      "file": "legacy-061.lpb",
+      "handoffCount": 22,
+      "active": 22,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 213,
+        "multibyteCuts": 211,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB061",
+        "seasonYear": 2000,
+        "totalRows": 22,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1330,
+          "duplicateCount": 1313,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB062",
+      "file": "legacy-062.lpb",
+      "handoffCount": 27,
+      "active": 27,
+      "void": 0,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 233,
+        "multibyteCuts": 231,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB062",
+        "seasonYear": 2001,
+        "totalRows": 27,
+        "newlyIssued": 27,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 1357,
+          "duplicateCount": 1330,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB063",
+      "file": "legacy-063.lpb",
+      "handoffCount": 31,
+      "active": 31,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 284,
+        "multibyteCuts": 282,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB063",
+        "seasonYear": 2002,
+        "totalRows": 31,
+        "newlyIssued": 31,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 1388,
+          "duplicateCount": 1357,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB064",
+      "file": "legacy-064.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 270,
+        "multibyteCuts": 268,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB064",
+        "seasonYear": 2003,
+        "totalRows": 29,
+        "newlyIssued": 27,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1415,
+          "duplicateCount": 1388,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB065",
+      "file": "legacy-065.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 243,
+        "multibyteCuts": 241,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB065",
+        "seasonYear": 2004,
+        "totalRows": 29,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1440,
+          "duplicateCount": 1415,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB066",
+      "file": "legacy-066.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 10,
+      "fragmentation": {
+        "passes": 274,
+        "multibyteCuts": 272,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB066",
+        "seasonYear": 2005,
+        "totalRows": 29,
+        "newlyIssued": 28,
+        "duplicateSkips": 0,
+        "parked": 1,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1468,
+          "duplicateCount": 1440,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB067",
+      "file": "legacy-067.lpb",
+      "handoffCount": 28,
+      "active": 28,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 258,
+        "multibyteCuts": 256,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB067",
+        "seasonYear": 2006,
+        "totalRows": 28,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 3,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1493,
+          "duplicateCount": 1468,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB068",
+      "file": "legacy-068.lpb",
+      "handoffCount": 24,
+      "active": 24,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 221,
+        "multibyteCuts": 219,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB068",
+        "seasonYear": 2007,
+        "totalRows": 24,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 1517,
+          "duplicateCount": 1493,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB069",
+      "file": "legacy-069.lpb",
+      "handoffCount": 30,
+      "active": 30,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 236,
+        "multibyteCuts": 234,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB069",
+        "seasonYear": 2008,
+        "totalRows": 30,
+        "newlyIssued": 28,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1545,
+          "duplicateCount": 1517,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB070",
+      "file": "legacy-070.lpb",
+      "handoffCount": 22,
+      "active": 22,
+      "void": 0,
+      "renameCount": 1,
+      "fragmentation": {
+        "passes": 215,
+        "multibyteCuts": 213,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB070",
+        "seasonYear": 2009,
+        "totalRows": 22,
+        "newlyIssued": 18,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1563,
+          "duplicateCount": 1545,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB071",
+      "file": "legacy-071.lpb",
+      "handoffCount": 26,
+      "active": 26,
+      "void": 0,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 258,
+        "multibyteCuts": 256,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB071",
+        "seasonYear": 2010,
+        "totalRows": 26,
+        "newlyIssued": 26,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 1589,
+          "duplicateCount": 1563,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB072",
+      "file": "legacy-072.lpb",
+      "handoffCount": 24,
+      "active": 24,
+      "void": 0,
+      "renameCount": 9,
+      "fragmentation": {
+        "passes": 244,
+        "multibyteCuts": 242,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB072",
+        "seasonYear": 2011,
+        "totalRows": 24,
+        "newlyIssued": 24,
+        "duplicateSkips": 0,
+        "parked": 0,
+        "parkedByReason": [],
+        "ledgerTotals": {
+          "issueCount": 1613,
+          "duplicateCount": 1589,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB073",
+      "file": "legacy-073.lpb",
+      "handoffCount": 22,
+      "active": 22,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 213,
+        "multibyteCuts": 211,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB073",
+        "seasonYear": 2012,
+        "totalRows": 22,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 5,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1630,
+          "duplicateCount": 1613,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB074",
+      "file": "legacy-074.lpb",
+      "handoffCount": 33,
+      "active": 32,
+      "void": 1,
+      "renameCount": 2,
+      "fragmentation": {
+        "passes": 286,
+        "multibyteCuts": 284,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB074",
+        "seasonYear": 2013,
+        "totalRows": 33,
+        "newlyIssued": 29,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1659,
+          "duplicateCount": 1630,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB075",
+      "file": "legacy-075.lpb",
+      "handoffCount": 21,
+      "active": 19,
+      "void": 2,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 218,
+        "multibyteCuts": 216,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB075",
+        "seasonYear": 2014,
+        "totalRows": 21,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 2,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1678,
+          "duplicateCount": 1659,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB076",
+      "file": "legacy-076.lpb",
+      "handoffCount": 27,
+      "active": 24,
+      "void": 3,
+      "renameCount": 8,
+      "fragmentation": {
+        "passes": 260,
+        "multibyteCuts": 258,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB076",
+        "seasonYear": 2015,
+        "totalRows": 27,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 8,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1697,
+          "duplicateCount": 1678,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB077",
+      "file": "legacy-077.lpb",
+      "handoffCount": 29,
+      "active": 28,
+      "void": 1,
+      "renameCount": 5,
+      "fragmentation": {
+        "passes": 244,
+        "multibyteCuts": 242,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB077",
+        "seasonYear": 2016,
+        "totalRows": 29,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 10,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 5
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1716,
+          "duplicateCount": 1697,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB078",
+      "file": "legacy-078.lpb",
+      "handoffCount": 25,
+      "active": 23,
+      "void": 2,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 247,
+        "multibyteCuts": 245,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB078",
+        "seasonYear": 2017,
+        "totalRows": 25,
+        "newlyIssued": 16,
+        "duplicateSkips": 0,
+        "parked": 9,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 6
+          },
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1732,
+          "duplicateCount": 1716,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB079",
+      "file": "legacy-079.lpb",
+      "handoffCount": 28,
+      "active": 27,
+      "void": 1,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 243,
+        "multibyteCuts": 241,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB079",
+        "seasonYear": 2018,
+        "totalRows": 28,
+        "newlyIssued": 21,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          },
+          {
+            "reason": null,
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1753,
+          "duplicateCount": 1732,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB080",
+      "file": "legacy-080.lpb",
+      "handoffCount": 20,
+      "active": 18,
+      "void": 2,
+      "renameCount": 2,
+      "fragmentation": {
+        "passes": 180,
+        "multibyteCuts": 178,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB080",
+        "seasonYear": 2019,
+        "totalRows": 20,
+        "newlyIssued": 14,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 2
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1767,
+          "duplicateCount": 1753,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB081",
+      "file": "legacy-081.lpb",
+      "handoffCount": 27,
+      "active": 26,
+      "void": 1,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 235,
+        "multibyteCuts": 233,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB081",
+        "seasonYear": 2000,
+        "totalRows": 27,
+        "newlyIssued": 20,
+        "duplicateSkips": 0,
+        "parked": 7,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": null,
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 2
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1787,
+          "duplicateCount": 1767,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB082",
+      "file": "legacy-082.lpb",
+      "handoffCount": 31,
+      "active": 28,
+      "void": 3,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 270,
+        "multibyteCuts": 268,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB082",
+        "seasonYear": 2001,
+        "totalRows": 31,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 12,
+        "parkedByReason": [
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1806,
+          "duplicateCount": 1787,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB083",
+      "file": "legacy-083.lpb",
+      "handoffCount": 26,
+      "active": 25,
+      "void": 1,
+      "renameCount": 9,
+      "fragmentation": {
+        "passes": 269,
+        "multibyteCuts": 267,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB083",
+        "seasonYear": 2002,
+        "totalRows": 26,
+        "newlyIssued": 20,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1826,
+          "duplicateCount": 1806,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB084",
+      "file": "legacy-084.lpb",
+      "handoffCount": 31,
+      "active": 28,
+      "void": 3,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 266,
+        "multibyteCuts": 264,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB084",
+        "seasonYear": 2003,
+        "totalRows": 31,
+        "newlyIssued": 20,
+        "duplicateSkips": 0,
+        "parked": 11,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 5
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1846,
+          "duplicateCount": 1826,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB085",
+      "file": "legacy-085.lpb",
+      "handoffCount": 29,
+      "active": 26,
+      "void": 3,
+      "renameCount": 4,
+      "fragmentation": {
+        "passes": 266,
+        "multibyteCuts": 264,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB085",
+        "seasonYear": 2004,
+        "totalRows": 29,
+        "newlyIssued": 17,
+        "duplicateSkips": 0,
+        "parked": 12,
+        "parkedByReason": [
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 3
+          },
+          {
+            "reason": null,
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 4
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          },
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1863,
+          "duplicateCount": 1846,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB086",
+      "file": "legacy-086.lpb",
+      "handoffCount": 22,
+      "active": 21,
+      "void": 1,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 223,
+        "multibyteCuts": 221,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB086",
+        "seasonYear": 2005,
+        "totalRows": 22,
+        "newlyIssued": 18,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 2
+          },
+          {
+            "reason": null,
+            "count": 1
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1881,
+          "duplicateCount": 1863,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB087",
+      "file": "legacy-087.lpb",
+      "handoffCount": 25,
+      "active": 24,
+      "void": 1,
+      "renameCount": 9,
+      "fragmentation": {
+        "passes": 239,
+        "multibyteCuts": 237,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB087",
+        "seasonYear": 2006,
+        "totalRows": 25,
+        "newlyIssued": 19,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 5
+          },
+          {
+            "reason": null,
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1900,
+          "duplicateCount": 1881,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB088",
+      "file": "legacy-088.lpb",
+      "handoffCount": 22,
+      "active": 22,
+      "void": 0,
+      "renameCount": 6,
+      "fragmentation": {
+        "passes": 205,
+        "multibyteCuts": 203,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB088",
+        "seasonYear": 2007,
+        "totalRows": 22,
+        "newlyIssued": 16,
+        "duplicateSkips": 0,
+        "parked": 6,
+        "parkedByReason": [
+          {
+            "reason": "ambiguous-alias",
+            "reasonLabel": "别名歧义",
+            "count": 3
+          },
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 3
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1916,
+          "duplicateCount": 1900,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB089",
+      "file": "legacy-089.lpb",
+      "handoffCount": 29,
+      "active": 29,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 257,
+        "multibyteCuts": 255,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB089",
+        "seasonYear": 2008,
+        "totalRows": 29,
+        "newlyIssued": 25,
+        "duplicateSkips": 0,
+        "parked": 4,
+        "parkedByReason": [
+          {
+            "reason": "part-name-mismatch",
+            "reasonLabel": "登记声部名与更名时间线不符",
+            "count": 1
+          },
+          {
+            "reason": "unknown-part",
+            "reasonLabel": "声部名查无此席",
+            "count": 2
+          },
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1941,
+          "duplicateCount": 1916,
+          "conflictCount": 0
+        }
+      }
+    },
+    {
+      "bookId": "LB090",
+      "file": "legacy-090.lpb",
+      "handoffCount": 28,
+      "active": 28,
+      "void": 0,
+      "renameCount": 7,
+      "fragmentation": {
+        "passes": 233,
+        "multibyteCuts": 231,
+        "failures": []
+      },
+      "expectationFailures": [],
+      "idempotencyFailures": [],
+      "summary": {
+        "bookId": "LB090",
+        "seasonYear": 2009,
+        "totalRows": 28,
+        "newlyIssued": 27,
+        "duplicateSkips": 0,
+        "parked": 1,
+        "parkedByReason": [
+          {
+            "reason": "seat-empty",
+            "reasonLabel": "本季该席为空声部",
+            "count": 1
+          }
+        ],
+        "ledgerTotals": {
+          "issueCount": 1968,
+          "duplicateCount": 1941,
+          "conflictCount": 0
+        }
+      }
+    }
+  ],
+  "ok": true
+}

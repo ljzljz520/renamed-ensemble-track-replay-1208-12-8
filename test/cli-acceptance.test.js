@@ -69,4 +69,39 @@ describe('CLI acceptance gate', () => {
     assert.ok(readdirSync(dir).includes('manifest.json'));
     assert.ok(readdirSync(dir).includes('packets.json'));
   });
+
+  test('`cli legacy-acceptance` exits 0 and writes a passing report', () => {
+    const r = runCli(['legacy-acceptance']);
+    assert.equal(r.status, 0, `stdout:\n${r.stdout}\nstderr:\n${r.stderr}`);
+    const reportPath = join(ROOT, 'reports', 'migration-acceptance-report.json');
+    assert.ok(existsSync(reportPath));
+    const report = JSON.parse(readFileSync(reportPath, 'utf8'));
+    assert.equal(report.ok, true);
+    assert.equal(report.bookCount, 90);
+    assert.equal(report.totals.issuedSecondPass, 0);
+    assert.equal(report.totals.fragmentationFailures, 0);
+    assert.equal(report.totals.idempotencyFailures, 0);
+  });
+
+  test('`cli legacy-review` shows the side-by-side table and holds ambiguous rows', () => {
+    const r = runCli(['legacy-review', 'fixtures/legacy/legacy-001.lpb']);
+    assert.equal(r.status, 0, r.stderr || r.stdout);
+    assert.match(r.stdout, /旧分谱册 LB001/);
+    assert.match(r.stdout, /现领谱人/);
+    assert.match(r.stdout, /待核/);
+  });
+
+  test('`cli legacy-migrate --json` returns summary and ledger totals', () => {
+    const r = runCli(['legacy-migrate', 'fixtures/legacy/legacy-002.lpb', '--json']);
+    assert.equal(r.status, 0, r.stderr || r.stdout);
+    const parsed = JSON.parse(r.stdout.slice(r.stdout.indexOf('{')));
+    assert.ok(parsed.summary.totalRows > 0);
+    assert.equal(parsed.ledger.issueCount, parsed.summary.newlyIssued);
+  });
+
+  test('`cli legacy-bench` meets the dual-core 150k deadline', () => {
+    const r = runCli(['legacy-bench'], { timeout: 120000 });
+    assert.equal(r.status, 0, r.stderr || r.stdout);
+    assert.match(r.stdout, /Legacy migration bench: PASS/);
+  });
 });

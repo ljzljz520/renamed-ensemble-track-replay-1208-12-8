@@ -1,0 +1,40 @@
+{
+  "format": "legacy-migration-bench-v1",
+  "startedAt": "2026-12-11T02:48:53.347Z",
+  "node": "v22.23.4",
+  "platform": "linux/arm64",
+  "cpuCount": 10,
+  "recordCount": 150000,
+  "chunkBytes": 2048,
+  "singleThread": {
+    "ms": 492.3,
+    "handoffs": 150000,
+    "issued": 150000,
+    "parked": 0,
+    "misrouted": 0
+  },
+  "dualWorker": {
+    "workerCount": 2,
+    "parseWallMs": 144.09,
+    "wallMs": 713.47,
+    "parseDeadlineMs": 2400,
+    "recordsPerSecond": 420480,
+    "parseRecordsPerSecond": 1142518,
+    "workerA": {
+      "parsedMs": 131.28891599999997,
+      "totalMs": 663.319208,
+      "handoffs": 150000,
+      "issued": 150000,
+      "parked": 0
+    },
+    "workerB": {
+      "parsedMs": 144.09329100000002,
+      "totalMs": 578.721291,
+      "handoffs": 150000,
+      "issued": 150000,
+      "parked": 0
+    }
+  },
+  "correctness": true,
+  "ok": true
+}

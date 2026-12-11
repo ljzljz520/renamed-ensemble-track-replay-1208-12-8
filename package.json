@@ -10,9 +10,12 @@
   "scripts": {
     "test": "node --test test/*.test.js",
     "generate": "node src/cli.js generate",
+    "legacy-generate": "node src/cli.js legacy-generate",
     "acceptance": "node src/cli.js acceptance",
+    "migration-acceptance": "node src/cli.js legacy-acceptance",
     "bench": "node src/cli.js bench",
-    "check": "node --test test/*.test.js && node src/cli.js acceptance && node src/cli.js bench"
+    "migration-bench": "node src/cli.js legacy-bench",
+    "check": "node --test test/*.test.js && node src/cli.js acceptance && node src/cli.js bench && node src/cli.js legacy-acceptance && node src/cli.js legacy-bench"
   },
   "engines": {
     "node": ">=20"

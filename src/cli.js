@@ -1,12 +1,22 @@
 #!/usr/bin/env node
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { generateAllScores, FIXTURE_DIR, loadFixtureDir } from './fixtures.js';
+import { generateAllScores, FIXTURE_DIR, buildScoreSpec } from './fixtures.js';
 import { runAcceptance, formatAcceptanceSummary } from './acceptance.js';
 import { runBench, formatBenchSummary } from './bench.js';
 import { decodeWhole } from './window.js';
 import { runSwapInterleaveScenario } from './scenarios.js';
-import { buildScoreSpec } from './fixtures.js';
+import {
+  generateLegacyBooks,
+  LEGACY_FIXTURE_DIR,
+  LEGACY_BOOK_COUNT,
+  buildCurrentRoster,
+} from './legacy-fixtures.js';
+import { decodeLegacyBookWhole } from './legacy-format.js';
+import { MigrationEngine, MigrationLedger, MIGRATION_STATUS } from './migration.js';
+import { reviewTable, reviewRowViewModel, summarizeMigration } from './review-view.js';
+import { runMigrationAcceptance, formatMigrationSummary } from './migration-acceptance.js';
+import { runMigrationBench, formatMigrationBenchSummary } from './migration-bench.js';
 
 const HELP = `etw — ensemble track window with mid-stream part renaming
 
@@ -21,6 +31,14 @@ Usage:
   node src/cli.js lookup <file.ens> <old-name>
                                            Resolve an old part name to its pre-rename segment
   node src/cli.js scenario <index>         Run the half-arrived swap scenario for score index 0..15
+  node src/cli.js legacy-generate [--out DIR]
+                                           Generate ${LEGACY_BOOK_COUNT} deterministic old part books + roster
+  node src/cli.js legacy-review <file.lpb> [--json]
+                                           Side-by-side admin review without issuing
+  node src/cli.js legacy-migrate <file.lpb> [--json]
+                                           Migrate one old book through the idempotent ledger
+  node src/cli.js legacy-acceptance        90-book fragmentation, correctness and idempotency gate
+  node src/cli.js legacy-bench             Dual-core 150k-handoff load hard line (< 2.4s)
   node src/cli.js all                      generate + acceptance + bench
 `;
 
@@ -168,6 +186,67 @@ async function main() {
         for (const c of result.checks) console.log(`${c.ok ? 'PASS' : 'FAIL'}  ${c.name}${c.ok ? '' : `  ${JSON.stringify(c.detail)}`}`);
         console.log(`\nScenario ${spec.id}: ${result.ok ? 'PASS' : 'FAIL'}`);
         if (!result.ok) process.exitCode = 1;
+        break;
+      }
+      case 'legacy-generate': {
+        const dir = args.flags.out ? join(process.cwd(), args.flags.out) : LEGACY_FIXTURE_DIR;
+        const result = generateLegacyBooks(dir);
+        console.log(`Generated ${result.manifest.count} legacy books in ${dir}`);
+        let issued = 0;
+        let pending = 0;
+        let voids = 0;
+        for (const e of result.manifest.books) {
+          issued += e.expectedIssued;
+          pending += e.expectedPending;
+          voids += e.expectedVoid;
+        }
+        console.log(`  expected: issued=${issued} pending=${pending} void=${voids}`);
+        break;
+      }
+      case 'legacy-review':
+      case 'legacy-migrate': {
+        const file = args._[1];
+        if (!file) throw new Error(`${cmd} requires <file.lpb>`);
+        const bytes = readFileSync(join(process.cwd(), file));
+        const book = decodeLegacyBookWhole(bytes);
+        const roster = buildCurrentRoster();
+        const engine = new MigrationEngine(roster, { ledger: new MigrationLedger() });
+        if (cmd === 'legacy-review') {
+          const rows = engine.reviewBook(book);
+          if (args.flags.json) {
+            console.log(JSON.stringify({ bookId: book.bookId, rows: rows.map(reviewRowViewModel) }, null, 2));
+          } else {
+            console.log(`旧分谱册 ${book.bookId}（${book.seasonYear} 年）并排核对：有效小节 / 当年席号 / 现领谱人`);
+            console.log(reviewTable(rows));
+            const pendingCount = rows.filter((r) => r.migrationStatus === MIGRATION_STATUS.PENDING).length;
+            console.log(`\n待核 ${pendingCount} 条，未发放；作废 ${rows.filter((r) => r.migrationStatus === 'void').length} 条。`);
+          }
+        } else {
+          const result = engine.migrateBook(book);
+          if (args.flags.json) {
+            console.log(JSON.stringify({
+              summary: summarizeMigration(result),
+              rows: result.rows.map(reviewRowViewModel),
+              ledger: result.ledger,
+            }, null, 2));
+          } else {
+            console.log(reviewTable(result.rows));
+            console.log(`\n${JSON.stringify(summarizeMigration(result), null, 2)}`);
+          }
+        }
+        break;
+      }
+      case 'legacy-acceptance': {
+        const dir = args.flags.dir ? join(process.cwd(), args.flags.dir) : LEGACY_FIXTURE_DIR;
+        const report = runMigrationAcceptance({ dir, regenerate: args.flags['no-generate'] !== true });
+        console.log(formatMigrationSummary(report));
+        if (!report.ok) process.exitCode = 1;
+        break;
+      }
+      case 'legacy-bench': {
+        const report = await runMigrationBench();
+        console.log(formatMigrationBenchSummary(report));
+        if (!report.ok) process.exitCode = 1;
         break;
       }
       case 'all': {

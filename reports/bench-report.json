@@ -1,18 +1,18 @@
 {
   "format": "etw-bench-v1",
-  "startedAt": "2026-12-10T22:14:36.697Z",
+  "startedAt": "2026-12-11T02:48:51.199Z",
   "node": "v22.23.4",
   "platform": "linux/arm64",
   "cpuCount": 10,
   "historyLookup": {
     "records": 300000,
     "queries": 2000,
-    "buildDecodeMs": 209.54,
+    "buildDecodeMs": 151.92,
     "minMs": 0,
     "avgMs": 0,
     "p95Ms": 0,
     "p99Ms": 0,
-    "maxMs": 0.037,
+    "maxMs": 0.021,
     "limitMs": 100,
     "passed": true,
     "correctness": [
@@ -114,8 +114,8 @@
         "logicalMiB": 32.9,
         "packets": 8422,
         "segments": 64000,
-        "workerMs": 369,
-        "workerMiBPerS": 89.8
+        "workerMs": 263,
+        "workerMiBPerS": 125.7
       },
       {
         "id": "B",
@@ -123,21 +123,21 @@
         "logicalMiB": 32.9,
         "packets": 8422,
         "segments": 64000,
-        "workerMs": 402,
-        "workerMiBPerS": 82.2
+        "workerMs": 278,
+        "workerMiBPerS": 119.1
       }
     ],
     "singleThread": {
       "wireMiB": 33.09,
-      "ms": 271,
-      "miBPerS": 121.9,
+      "ms": 195,
+      "miBPerS": 170.1,
       "records": 64010,
       "tracks": 8
     },
     "dualWorker": {
-      "wallMs": 462,
+      "wallMs": 315,
       "totalWireMiB": 66.18,
-      "aggregateMiBPerS": 143.3,
+      "aggregateMiBPerS": 210.4,
       "workerCount": 2,
       "limitMiBPerS": 5,
       "passed": true
